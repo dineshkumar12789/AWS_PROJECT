@@ -1,0 +1,29 @@
+# Local environment (loaded by `agentcore dev`; never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node
+node_modules/
+
+# AgentCore CLI state (exclude local scratch, traces, logs, and deployed-state ARNs)
+agentcore/.cli/*
+
+# AgentCore build cache (CodeZip dependency staging)
+agentcore/.cache/
+
+# CDK
+agentcore/cdk/cdk.out/
+agentcore/cdk/dist/
+
+# Traces, logs, and backup snapshots
+trace.json
+*.trace.json
+*.log
+*.bak
+*.before-secure
